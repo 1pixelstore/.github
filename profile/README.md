@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Pixel-Store-Logo-round.png](https://i.postimg.cc/hvQNtNt6/Pixel-Store-Logo-round.png)](https://postimg.cc/D4FxCjsP)
+<img src="https://files.catbox.moe/uhbme7.png" alt="pixel store logo" width="150">
 
 # Pixel Store
 
